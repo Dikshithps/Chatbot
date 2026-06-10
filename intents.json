@@ -1,0 +1,42 @@
+{
+  "intents": [
+    {
+      "tag": "task",
+      "patterns": [
+        "Hi","hello","hi","Hello"
+      ],
+      "responses": [
+        "Hello"
+      ]
+    },
+    {
+      "tag": "task",
+      "patterns": [
+        "task?"
+      ],
+      "responses": [
+        "Your task today is to know about python basics "
+      ]
+    },
+    {
+      "tag": "mentor",
+      "patterns": [
+        "Who is my mentor?",
+        "Mentor details"
+      ],
+      "responses": [
+        "Your mentor is Parvathy MR."
+      ]
+    },
+    {
+      "tag": "mentor",
+      "patterns": [
+        "which Domain can be selected? "
+
+      ],
+      "responses": [
+        "web development ,UI/UX,Cybersecurity etc"
+      ]
+    }
+  ]
+}
